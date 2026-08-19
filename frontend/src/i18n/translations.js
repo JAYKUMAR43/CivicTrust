@@ -1,0 +1,108 @@
+export const translations = {
+  en: {
+    brand_title: "Smart Governance",
+    brand_subtitle: "Tri-Panel Civic Transparency Platform",
+    nav_citizen: "Citizen Panel",
+    nav_officer: "Officer Panel",
+    nav_govt: "Government Panel",
+    btn_signout: "Sign Out",
+    demo_mode: "Demo Persona Switcher",
+
+    // Citizen
+    citizen_hero_title: "Civic Transparency & Public Accountability",
+    citizen_hero_desc: "Browse approved government development schemes, inspect transparent fund utilization logs, and lodge geotagged grievances with photo evidence.",
+    tab_projects: "Public Schemes Directory",
+    tab_lodge: "Lodge New Grievance",
+    tab_track: "My Grievances Tracker",
+    lodge_title: "Lodge Geotagged Civic Complaint",
+    lodge_desc: "Report local infrastructure damage, water supply disruptions, road hazards, or sanitation issues directly to field municipal engineers.",
+    field_category: "Grievance Category",
+    field_desc: "Detailed Description (You can type in English, Hindi, etc.)",
+    field_project: "Linked Civic Scheme (Optional)",
+    field_photo: "Inspection Photo Evidence",
+    btn_detect_gps: "Auto-Detect GPS Location",
+    btn_submit_complaint: "Submit Geotagged Grievance",
+
+    // Officer
+    officer_panel_title: "Field Authority Panel",
+    officer_welcome: "Officer Dashboard",
+    btn_log_progress: "Log Project Progress",
+    btn_new_scheme: "New Scheme",
+    stat_assigned: "Assigned Grievances",
+    stat_resolution_rate: "Resolution Rate",
+    stat_avg_turnaround: "Avg Turnaround",
+    stat_pending_7d: "Pending > 7 Days",
+    queue_title: "Assigned Grievances Queue",
+    ai_priority_high: "HIGH AI PRIORITY",
+    ai_priority_med: "MEDIUM PRIORITY",
+    ai_priority_low: "LOW PRIORITY",
+
+    // Government
+    govt_title: "Apex Oversight & District Health Index",
+    govt_tab_health: "District Health",
+    govt_tab_officers: "Officer Matrix",
+    govt_tab_anomalies: "Anomaly Center",
+    govt_tab_audit: "Project Audit Trail",
+    ai_briefing_title: "AI Executive District Intelligence Briefing",
+    btn_regenerate_ai: "Regenerate AI Briefing",
+    risk_forecast_title: "AI Predictive Risk Forecast",
+
+    // AI Chatbot
+    chat_header: "Smart Governance AI Assistant",
+    chat_placeholder: "Ask about complaints, schemes, SLA deadlines, or anomaly flags...",
+    chat_send: "Send",
+  },
+  hi: {
+    brand_title: "स्मार्ट गवर्नेंस",
+    brand_subtitle: "त्रि-स्तरीय नागरिक पारदर्शिता मंच",
+    nav_citizen: "नागरिक पैनल",
+    nav_officer: "अधिकारी पैनल",
+    nav_govt: "प्रशासनिक पैनल",
+    btn_signout: "लॉग आउट",
+    demo_mode: "डेमो प्रोफाइल स्विचर",
+
+    // Citizen
+    citizen_hero_title: "नागरिक पारदर्शिता एवं सार्वजनिक जवाबदेही",
+    citizen_hero_desc: "स्वीकृत विकास योजनाओं की जांच करें, पारदर्शी फंड उपयोग देखें और फोटो प्रमाण के साथ भू-टैग की गई शिकायतें दर्ज करें।",
+    tab_projects: "सार्वजनिक योजनाएं",
+    tab_lodge: "नई शिकायत दर्ज करें",
+    tab_track: "मेरी शिकायतें ट्रैक करें",
+    lodge_title: "भू-टैग्ड नागरिक शिकायत दर्ज करें",
+    lodge_desc: "सड़क गड्ढे, जलापूर्ति, बिजली या स्वच्छता संबंधी समस्याओं की सीधे नगर निगम इंजीनियरों को रिपोर्ट करें।",
+    field_category: "शिकायत श्रेणी",
+    field_desc: "विस्तृत विवरण (आप हिंदी या अंग्रेजी में लिख सकते हैं)",
+    field_project: "संबंधित सरकारी योजना (वैकल्पिक)",
+    field_photo: "मौके की फोटो प्रमाण",
+    btn_detect_gps: "जीपीएस लोकेशन स्वतः प्राप्त करें",
+    btn_submit_complaint: "शिकायत सबमिट करें",
+
+    // Officer
+    officer_panel_title: "क्षेत्रीय प्राधिकरण पैनल",
+    officer_welcome: "अधिकारी डैशबोर्ड",
+    btn_log_progress: "प्रगति और फंड दर्ज करें",
+    btn_new_scheme: "नई योजना बनाएं",
+    stat_assigned: "कुल सौंपी गई शिकायतें",
+    stat_resolution_rate: "समाधान दर",
+    stat_avg_turnaround: "औसत समाधान समय",
+    stat_pending_7d: "7 दिनों से लंबित",
+    queue_title: "सौंपी गई शिकायतों की सूची",
+    ai_priority_high: "उच्च एआई प्राथमिकता",
+    ai_priority_med: "मध्यम प्राथमिकता",
+    ai_priority_low: "सामान्य प्राथमिकता",
+
+    // Government
+    govt_title: "शीर्ष प्रशासनिक निगरानी एवं जिला स्वास्थ्य सूचकांक",
+    govt_tab_health: "जिला स्वास्थ्य",
+    govt_tab_officers: "अधिकारी प्रदर्शन",
+    govt_tab_anomalies: "विसंगति निगरानी केंद्र",
+    govt_tab_audit: "परियोजना ऑडिट ट्रेल",
+    ai_briefing_title: "एआई कार्यकारी जिला विश्लेषण रिपोर्ट",
+    btn_regenerate_ai: "एआई रिपोर्ट रीफ्रेश करें",
+    risk_forecast_title: "एआई पूर्वानुमानित जोखिम स्कोर",
+
+    // AI Chatbot
+    chat_header: "स्मार्ट गवर्नेंस एआई सहायक",
+    chat_placeholder: "शिकायत की स्थिति, योजना प्रगति या विसंगतियों के बारे में पूछें...",
+    chat_send: "भेजें",
+  },
+};
