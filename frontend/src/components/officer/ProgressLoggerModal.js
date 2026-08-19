@@ -23,11 +23,12 @@ export const ProgressLoggerModal = ({
       citizenAPI
         .getProjects()
         .then((res) => {
-          setProjects(res.data || []);
+          const projectList = res.data || [];
+          setProjects(projectList);
           const targetId = preselectedProjectId || projectId;
           const initial = targetId
-            ? res.data.find((p) => p.id === parseInt(targetId))
-            : res.data[0];
+            ? projectList.find((p) => p.id === parseInt(targetId))
+            : projectList[0];
           if (initial) {
             setProjectId(initial.id);
             setProgressPercent(initial.progress_percent || 0);
@@ -37,7 +38,7 @@ export const ProgressLoggerModal = ({
         })
         .catch((err) => console.error("Error loading projects for logger:", err));
     }
-  }, [isOpen, preselectedProjectId]);
+  }, [isOpen, preselectedProjectId, projectId]);
 
   if (!isOpen) return null;
 
